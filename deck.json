@@ -1,0 +1,210 @@
+[
+  {
+    "quarter": 1,
+    "category": "Mergers",
+    "headline": "Who acquired xAI?",
+    "options": [
+      "Tesla",
+      "SpaceX"
+    ],
+    "correct": 1,
+    "receipt": "SpaceX brought AI into orbit",
+    "tier": "regular",
+    "source": "https://www.reuters.com/business/media-telecom/us-space-stocks-rise-after-musks-spacex-merges-with-xai-125-trillion-valuation-2026-02-03/"
+  },
+  {
+    "quarter": 1,
+    "category": "Drama",
+    "headline": "Netflix’s next Warner bid?",
+    "options": [
+      "Walk away",
+      "Bid higher"
+    ],
+    "correct": 0,
+    "receipt": "Netflix refused to bid higher",
+    "tier": "regular",
+    "source": "https://about.netflix.com/en/news/netflix-declines-to-raise-offer-for-warner-bros"
+  },
+  {
+    "quarter": 1,
+    "category": "Hardware",
+    "headline": "MacBook Neo runs on…",
+    "options": [
+      "M5",
+      "A18 Pro"
+    ],
+    "correct": 1,
+    "receipt": "An iPhone chip powers Neo",
+    "tier": "regular",
+    "source": "https://support.apple.com/en-in/126322"
+  },
+  {
+    "quarter": 1,
+    "category": "Mergers",
+    "headline": "Who snapped up Wiz?",
+    "options": [
+      "Google",
+      "Microsoft"
+    ],
+    "correct": 0,
+    "receipt": "Google closed the Wiz deal",
+    "tier": "regular",
+    "source": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/wiz-acquisition/"
+  },
+  {
+    "quarter": 2,
+    "category": "Graveyard",
+    "headline": "Which OpenAI app shut down?",
+    "options": [
+      "ChatGPT",
+      "Sora"
+    ],
+    "correct": 1,
+    "receipt": "Sora went dark in April",
+    "tier": "regular",
+    "source": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation"
+  },
+  {
+    "quarter": 2,
+    "category": "Mergers",
+    "headline": "Who agreed to buy Globalstar?",
+    "options": [
+      "Amazon",
+      "SpaceX"
+    ],
+    "correct": 0,
+    "receipt": "Amazon reached for more satellites",
+    "tier": "gold",
+    "source": "https://www.aboutamazon.com/news/company-news/amazon-globalstar-apple"
+  },
+  {
+    "quarter": 2,
+    "category": "Space",
+    "headline": "Artemis II astronauts…",
+    "options": [
+      "Landed",
+      "Flew past"
+    ],
+    "correct": 1,
+    "receipt": "They circled the Moon without landing",
+    "tier": "regular",
+    "source": "https://www.nasa.gov/news-release/NASA-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/"
+  },
+  {
+    "quarter": 2,
+    "category": "Succession",
+    "headline": "Cook’s next Apple role?",
+    "options": [
+      "Executive chair",
+      "Advisor"
+    ],
+    "correct": 0,
+    "receipt": "Cook picked the chairman’s seat",
+    "tier": "regular",
+    "source": "https://www.apple.com/in/newsroom/2026/04/tim-cook-to-become-apple-executive-chairman-john-ternus-to-become-apple-ceo/"
+  },
+  {
+    "quarter": 3,
+    "category": "Underdog",
+    "headline": "Firefox on Windows 7?",
+    "options": [
+      "Extended",
+      "Retired"
+    ],
+    "correct": 0,
+    "receipt": "Mozilla added six more months",
+    "tier": "regular",
+    "source": "https://support.mozilla.org/en-US/kb/firefox-users-windows-7-8-and-81-moving-extended-support"
+  },
+  {
+    "quarter": 3,
+    "category": "Hardware",
+    "headline": "Pixel 11 camera bar?",
+    "options": [
+      "Thicker",
+      "Thinner"
+    ],
+    "correct": 1,
+    "receipt": "Google trimmed it by 40%",
+    "tier": "regular",
+    "source": "https://blog.google/intl/en-in/products/hardware/the-pixel-11-series-your-most-personal-pixel-yet/"
+  },
+  {
+    "quarter": 3,
+    "category": "Pricing",
+    "headline": "ChatGPT Pro 500 monthly price?",
+    "options": [
+      "$500",
+      "$50"
+    ],
+    "correct": 0,
+    "receipt": "The name gave it away",
+    "tier": "regular",
+    "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+  },
+  {
+    "quarter": 3,
+    "category": "Succession",
+    "headline": "Who succeeded Tim Cook?",
+    "options": [
+      "Eddy Cue",
+      "John Ternus"
+    ],
+    "correct": 1,
+    "receipt": "Ternus took the corner office",
+    "tier": "regular",
+    "source": "https://www.apple.com/leadership/john-ternus/"
+  },
+  {
+    "quarter": 4,
+    "category": "Graveyard",
+    "headline": "Microsoft retired which app?",
+    "options": [
+      "Publisher",
+      "PowerPoint"
+    ],
+    "correct": 0,
+    "receipt": "Publisher reached its final edition",
+    "tier": "regular",
+    "source": "https://support.microsoft.com/en-us/publisher/microsoft-publisher-will-no-longer-be-supported-after-october-2026"
+  },
+  {
+    "quarter": 4,
+    "category": "AI",
+    "headline": "GPT-6.2 Sol’s launch sibling?",
+    "options": [
+      "Luna",
+      "Astra"
+    ],
+    "correct": 1,
+    "receipt": "Astra and Sol launched together",
+    "tier": "gold",
+    "source": "https://help.openai.com/en/articles/9624314-model-release-notes"
+  },
+  {
+    "quarter": 4,
+    "category": "Hardware",
+    "headline": "October’s M6 MacBook Pro size?",
+    "options": [
+      "14 inches",
+      "16 inches"
+    ],
+    "correct": 0,
+    "receipt": "M6 debuted on the fourteen-inch",
+    "tier": "regular",
+    "source": "https://www.apple.com/in/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/"
+  },
+  {
+    "quarter": 4,
+    "category": "AI",
+    "headline": "Google Cloud launched which agent?",
+    "options": [
+      "Gemini",
+      "Claude"
+    ],
+    "correct": 0,
+    "receipt": "Gemini went to work",
+    "tier": "regular",
+    "source": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-at-work/"
+  }
+]
